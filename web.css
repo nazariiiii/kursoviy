@@ -1,0 +1,248 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+    
+    body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: rgb(53, 53, 53);
+        background-size: cover;
+    }
+    
+    .gallery {
+        display: grid;
+    }
+    
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        /* 3 фото в ряд */
+        grid-template-rows: repeat(2, 200px);
+        /* 2 ряди по 200px */
+        gap: 35px;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding-right: 80%;
+        padding-top: 19%;
+    }
+    
+    q .news-item img {
+        height: 290px;
+        width: 390px;
+        border-radius: 25px;
+    }
+    
+    .gallery-photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        position: relative;
+    }
+    
+    .gallery-photo img {
+        height: 220px;
+        width: 290px;
+        border-radius: 15px;
+        border: 2px solid white;
+    }
+    
+    .caption {
+        position: absolute;
+        bottom: -20px;
+        border-radius: 25px;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        color: #fff;
+        text-align: center;
+        padding: 8px;
+        font-size: 15px;
+        transform: translateY( 100%);
+        transition: transform 0.3s ease, opacity 0.3s ease;
+        opacity: 0;
+    }
+    
+    .gallery-photo:hover .caption {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+    .banner {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+    }
+    
+    .navbar {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 50px;
+        position: fixed;
+        left: 0;
+    }
+    
+    .news {
+        padding-top: 300px;
+        color: white;
+    }
+    
+    .zagolovok {
+        text-align: center;
+        margin-top: -10vh;
+    }
+    
+    .news-item img {
+        height: 100%;
+        width: 100%;
+        border-radius: 25px;
+    }
+    
+    .news-list {
+        padding-top: 89px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px;
+        gap: 250px;
+    }
+    
+    .newscontainer {
+        color: white;
+        text-align: center;
+        padding-top: 30%;
+        width: 70%;
+    }
+    
+    .news-content {
+        text-align: center;
+        padding-top: 20px;
+    }
+    
+    .news-content a {
+        color: white;
+    }
+    
+    .maincon {
+        color: #fff;
+        text-align: center;
+        padding-top: 400px;
+        width: 900px;
+    }
+    
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .logo img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    
+    .navigator ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .navigator ul li {
+        position: static;
+        margin: 0;
+    }
+    
+    .navigator ul li a {
+        text-decoration: none;
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 18px;
+        position: relative;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+    
+    .navigator ul li a::after {
+        content: '';
+        height: 3px;
+        width: 0;
+        background: #009688;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        transition: width 0.5s;
+    }
+    
+    .contacts table {
+        border-radius: 25px;
+        overflow: hidden;
+        position: absolute;
+        top: 200px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 5;
+        background-color: transparent;
+        padding: 5 px;
+        border-collapse: collapse;
+    }
+    
+    button {
+        width: 200px;
+        padding: 15px 0;
+        text-align: center;
+        margin: 20px 10px;
+        border-radius: 25px;
+        font-weight: bold;
+        background: linear-gradient(to left, transparent 50%, hsl(214, 66%, 34%) 50%);
+        background-size: 200% 100%;
+        background-position: right;
+        color: #fff;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        transition: background-position 0.4s ease-in-out, color 0.4s;
+    }
+    
+    button:hover {
+        background-position: left;
+        color: #fff;
+    }
+    
+    .contacts table th,
+    .contacts table td {
+        background-color: rgb(150, 150, 150);
+        color: #ffffff;
+        font-weight: bold;
+        padding: 15px;
+    }
+    
+    .contacts table tr:hover {
+        background-color: rgb(255, 255, 255);
+    }
+    
+    .contacts table td {
+        transition: background-color 0.3s ease;
+    }
+    
+    .contacts table tr:last-child td {
+        border-bottom: none;
+    }
+    
+    .contacts table th[colspan="2"] {
+        background-color: rgba(14, 91, 255, 0.3);
+        font-size: 20px;
+        color: #fff;
+        padding: 15px;
+        font-weight: bold;
+    }
